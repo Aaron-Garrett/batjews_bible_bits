@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/batjews_bible_bits/static/css/main.56af9316.css",
-    "main.js": "/batjews_bible_bits/static/js/main.80c17e3e.js",
+    "main.js": "/batjews_bible_bits/static/js/main.5677bb96.js",
     "static/js/453.7b75fe26.chunk.js": "/batjews_bible_bits/static/js/453.7b75fe26.chunk.js",
     "static/media/siteHeader.png": "/batjews_bible_bits/static/media/siteHeader.94e38540ac9f7ab236fa.png",
     "static/media/June 9, 2026.docx": "/batjews_bible_bits/static/media/June 9, 2026.2faf229f698d8ecddd38.docx",
-    "static/media/December 16, 2026.docx": "/batjews_bible_bits/static/media/December 16, 2026.2e8e46fffec3cdb4a261.docx",
+    "static/media/December 16, 2026.docx": "/batjews_bible_bits/static/media/December 16, 2026.9b319d709ad8a8a7c08a.docx",
     "static/media/April 12, 2026.docx": "/batjews_bible_bits/static/media/April 12, 2026.05ddaf6d8b7415dddf49.docx",
     "static/media/October 29, 2026.docx": "/batjews_bible_bits/static/media/October 29, 2026.a682f261bcd960ac76dd.docx",
     "static/media/September 28, 2026.docx": "/batjews_bible_bits/static/media/September 28, 2026.ee760e25fa9421b352a5.docx",
@@ -27,11 +27,11 @@
     "static/media/July 26, 2026.docx": "/batjews_bible_bits/static/media/July 26, 2026.20c6533e0b559d5ee4e7.docx",
     "index.html": "/batjews_bible_bits/index.html",
     "main.56af9316.css.map": "/batjews_bible_bits/static/css/main.56af9316.css.map",
-    "main.80c17e3e.js.map": "/batjews_bible_bits/static/js/main.80c17e3e.js.map",
+    "main.5677bb96.js.map": "/batjews_bible_bits/static/js/main.5677bb96.js.map",
     "453.7b75fe26.chunk.js.map": "/batjews_bible_bits/static/js/453.7b75fe26.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.56af9316.css",
-    "static/js/main.80c17e3e.js"
+    "static/js/main.5677bb96.js"
   ]
 }
